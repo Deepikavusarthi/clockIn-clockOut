@@ -1,0 +1,8 @@
+E:\Deepika Assignments\Project\ClockInClockOut\bin\Debug\netcoreapp2.1\ClockInClockOut.deps.json
+E:\Deepika Assignments\Project\ClockInClockOut\bin\Debug\netcoreapp2.1\ClockInClockOut.runtimeconfig.json
+E:\Deepika Assignments\Project\ClockInClockOut\bin\Debug\netcoreapp2.1\ClockInClockOut.runtimeconfig.dev.json
+E:\Deepika Assignments\Project\ClockInClockOut\bin\Debug\netcoreapp2.1\ClockInClockOut.dll
+E:\Deepika Assignments\Project\ClockInClockOut\obj\Debug\netcoreapp2.1\ClockInClockOut.csprojAssemblyReference.cache
+E:\Deepika Assignments\Project\ClockInClockOut\obj\Debug\netcoreapp2.1\ClockInClockOut.csproj.CoreCompileInputs.cache
+E:\Deepika Assignments\Project\ClockInClockOut\obj\Debug\netcoreapp2.1\ClockInClockOut.AssemblyInfoInputs.cache
+E:\Deepika Assignments\Project\ClockInClockOut\obj\Debug\netcoreapp2.1\ClockInClockOut.AssemblyInfo.cs
